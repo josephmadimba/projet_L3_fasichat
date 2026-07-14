@@ -1,0 +1,20 @@
+{
+    "name": "fasi/fasichat",
+    "description": "Plateforme de messagerie académique FasiChat en PHP POO",
+    "type": "projet",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "joseph madimba"
+        }
+    ],
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "Core\\": "src/Core/",
+            "Entities\\": "src/Entities/",
+            "Repositories\\": "src/Repositories/",
+            "Services\\": "src/Services/"
+        }
+    }
+}
